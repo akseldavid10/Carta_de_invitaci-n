@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7f1">
+  <title>Celso y Andrea · Nuestra boda</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="invitacion.js"></script>
+</head>
+<body>
+  <main class="portada" id="portada">
+    <header class="cabecera"><span>Nuestra boda</span><b>C <i>&amp;</i> A</b><span><time datetime="2027-03-27">27 · 03 · 2027</time></span></header>
+    <section class="escena">
+      <p class="marca">Correspondencia de boda</p>
+      <h1>Una carta <em>para ti</em></h1>
+      <div class="marco" aria-hidden="true">
+        <div class="foto">
+          <div class="interior"></div>
+          <div class="solapa"></div>
+          <div class="abertura"><img id="saliente" alt=""></div>
+          <div class="bolsillo"></div>
+        </div>
+      </div>
+      <button id="abrir" class="abrir" type="button">Toca para abrir el sobre <span aria-hidden="true">↗</span></button>
+      <p id="aviso" role="status"></p>
+    </section>
+  </main>
+  <main class="lectura" id="lectura" hidden>
+    <p class="marca">Nuestra invitación</p>
+    <h1 tabindex="-1">Con todo <em>nuestro amor</em></h1>
+    <img id="carta" alt="Carta personalizada de invitación a la boda de Celso y Andrea">
+    <button id="cerrar" type="button">Volver al sobre</button>
+  </main>
+</body>
+</html>

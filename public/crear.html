@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Crear una invitación · Celso y Andrea</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="crear.js"></script>
+</head>
+<body>
+  <main class="panel">
+    <p class="marca">Celso &amp; Andrea · Correspondencia</p>
+    <h1>Preparar un <em>sobre</em></h1>
+    <p>Elige la carta de la familia. Cada envío crea un enlace nuevo y conserva los anteriores.</p>
+    <form id="formulario">
+      <fieldset style="border:0; margin:0; padding:0">
+        <label>Nombre para identificar el enlace
+          <input name="familia" placeholder="Familia Martínez Meza" maxlength="80" required>
+        </label>
+        <label>Carta personalizada · JPG o PNG, hasta 4 MB
+          <input type="file" name="imagen" accept="image/jpeg,image/png" required>
+        </label>
+        <label>Clave de administración
+          <input type="password" name="clave" autocomplete="current-password" required>
+        </label>
+        <button type="submit">Generar enlace</button>
+      </fieldset>
+    </form>
+    <p id="estado" role="status"></p>
+    <section id="resultado" hidden>
+      <label>Enlace para compartir <input id="enlace" readonly></label>
+      <button id="copiar" type="button">Copiar enlace</button>
+      <a id="probar" target="_blank" rel="noopener">Ver invitación ↗</a>
+    </section>
+    <p><a href="./?carta=familia-martinez-meza">Ver el ejemplo de la familia Martínez Meza</a></p>
+  </main>
+</body>
+</html>
